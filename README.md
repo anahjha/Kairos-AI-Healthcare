@@ -1,110 +1,87 @@
 # Kairos – AI-Powered Rural Healthcare Assistance
 
-**An AI-driven healthcare assistance system designed to support ASHA workers and improve access to preliminary healthcare support in underserved communities.**
+Kairos is an AI-powered healthcare assistance project designed to support healthcare workers, particularly ASHA workers, in underserved and rural communities. The project explores the use of biomedical language models and large language models to support preliminary health information processing and assist healthcare workers in determining when cases may require further medical attention.
 
----
-
-## Overview
-
-Kairos is a HealthTech project developed to explore the application of Artificial Intelligence in addressing healthcare accessibility challenges in rural and underserved communities.
-
-The system focuses on supporting ASHA (Accredited Social Health Activist) workers through AI-assisted healthcare information processing and preliminary triage workflows, helping facilitate appropriate escalation to qualified healthcare professionals.
-
-The project incorporates Large Language Models and biomedical language processing technologies to explore how AI can support community-level healthcare workflows.
+The system is intended as a support tool, not a replacement for qualified medical professionals or clinical diagnosis.
 
 ## Problem Statement
 
-Rural healthcare systems often face challenges involving limited medical infrastructure, shortages of healthcare professionals, and barriers to timely access to preliminary healthcare assistance.
+Rural and underserved communities often face limited access to healthcare infrastructure and qualified medical professionals. Frontline healthcare workers play an important role in bridging this gap, but may need additional support when handling health-related information and identifying cases that require escalation.
 
-ASHA workers play a critical role in connecting underserved communities with healthcare services. However, access to structured medical information and preliminary decision-support resources can remain limited.
-
-Kairos explores the use of AI-driven technologies to support these workers through accessible and structured healthcare assistance.
+Kairos explores how AI-based language technologies can assist in this process.
 
 ## Objectives
 
-- Explore the application of LLMs in healthcare assistance.
-- Develop an AI-powered backend for preliminary healthcare information processing.
-- Integrate specialised language models for healthcare-oriented NLP.
-- Support structured preliminary assessment and appropriate escalation workflows.
-- Prioritise human oversight, transparency, and responsible AI practices.
+- Explore the application of large language models in healthcare assistance.
+- Integrate biomedical language-processing approaches into an AI pipeline.
+- Develop a functioning backend for processing healthcare-related inputs.
+- Support preliminary triage workflows and escalation to qualified healthcare professionals.
+- Explore the practical application of AI in resource-constrained healthcare environments.
 
 ## Technology Stack
 
-| Technology | Purpose |
+| Technology | Application |
 |---|---|
-| Python | Backend development and AI pipeline |
+| Python | Core application development |
 | MedGemma 4B IT | Healthcare-oriented language model |
 | LM Studio | Local model inference |
-| Hugging Face Transformers | Language model integration |
+| Hugging Face Transformers | Model integration and experimentation |
 | PubMedBERT | Biomedical NLP experimentation |
-| ClinicalBERT | Clinical language model experimentation |
+| ClinicalBERT | Clinical language-model experimentation |
 
-## AI Architecture & Implementation
+## AI Architecture and Implementation
 
-The core engineering component of Kairos is its AI backend, built around the integration of healthcare-oriented language models.
+The core of Kairos is its AI pipeline, developed to connect healthcare-oriented language-processing approaches with a large language model.
 
 ### 1. MedGemma Integration
+Integrated Google's MedGemma 4B IT model through LM Studio for local inference and healthcare-oriented language processing.
 
-- Integrated Google's MedGemma 4B IT model.
-- Used LM Studio as the local inference environment.
-- Developed the application-side integration for healthcare-oriented language processing.
+### 2. Biomedical NLP Exploration
+Experimented with PubMedBERT and ClinicalBERT to explore biomedical and clinical text-processing approaches.
 
-### 2. Biomedical Language Model Exploration
+### 3. Application Logic
+Developed the main application logic responsible for connecting the AI components and coordinating the processing workflow.
 
-Explored specialised biomedical NLP models to investigate their potential applications in healthcare information processing.
-
-- **PubMedBERT:** Experimentation with biomedical language representations.
-- **ClinicalBERT:** Exploration of clinical text processing and healthcare-specific language understanding.
-
-These models were explored as part of the development and evaluation process and should not be interpreted as independently deployed components of the final system.
-
-### 3. AI Pipeline Development
-
-Developed the central AI application logic responsible for bringing the individual components together.
-
-Key areas of work included:
-
-- Model integration and orchestration.
-- Backend application logic.
-- Communication between AI components.
-- Integration testing and benchmarking.
-- Development of a unified AI-assisted healthcare workflow.
-
-## Project Status
-
-The project reached completion with a functioning backend and AI pipeline.
-
-The frontend/web interface remained incomplete due to the absence of a dedicated frontend development resource within the team. Consequently, the completed backend functionality and the proposed user-facing interface represent different stages of project completion.
+### 4. PubMed-Related Component
+Worked on the PubMed-related component as part of the broader AI pipeline. The external PubMed API was not retained in the final implementation.
 
 ## My Contribution
 
-**AI/ML Pipeline Development & Architecture**
+**AI Pipeline Development and Architecture**
 
-- Designed and developed the end-to-end AI pipeline.
-- Implemented MedGemma 4B IT integration through LM Studio.
-- Explored and experimented with PubMedBERT and ClinicalBERT.
-- Developed the PubMed-related component and worked on its integration before removing the external PubMed API from the final implementation.
-- Built the main application logic connecting the AI components.
-- Worked on backend integration, model experimentation, benchmarking, and testing.
+My primary contribution to the six-member project was the AI pipeline and its core implementation.
 
-## Team
+- Developed the AI pipeline and its overall architecture.
+- Worked on the integration of MedGemma 4B IT through LM Studio.
+- Experimented with PubMedBERT and ClinicalBERT for biomedical and clinical NLP applications.
+- Developed the PubMed-related component.
+- Implemented the main application logic connecting the AI components.
+- Worked on integrating and testing the backend AI workflow.
 
-Developed collaboratively by a six-member team as a HealthTech initiative at KIIT University.
+## Project Status
 
-**Recognition:** Selected among the Top 100 teams at KIIT for the Smart India Hackathon (SIH) HealthTech initiative.
+The project reached a functioning backend stage, with the core AI pipeline implemented and operational.
+
+The frontend and complete user-facing web interface remained incomplete. Consequently, this repository primarily documents the backend and AI implementation rather than a fully deployed end-user application.
+
+## Recognition
+
+Kairos was selected among the **Top 100 teams at KIIT** for the Smart India Hackathon (SIH) HealthTech initiative.
 
 ## Future Scope
 
-- Development of a complete user-facing web interface.
-- Further evaluation of healthcare-oriented language models.
-- Enhanced voice-assisted interaction.
-- Improved workflow visualisation and auditability.
-- Further validation of AI-generated outputs and escalation mechanisms.
+Potential areas for further development include:
 
-## Responsible AI & Disclaimer
+- Completing the frontend and user-facing interface.
+- Conducting broader model evaluation and testing.
+- Improving the healthcare-worker interaction workflow.
+- Strengthening auditability and traceability of AI-assisted outputs.
+- Further validation with appropriate healthcare professionals and domain experts.
 
-Kairos is an experimental academic project and is not a clinically validated diagnostic system.
+## Responsible AI
 
-It is intended to explore AI-assisted healthcare support and does not replace qualified healthcare professionals, medical diagnosis, or treatment.
+Kairos is an exploratory healthcare technology project. Its outputs should not be treated as medical diagnoses or substitutes for professional medical advice. Any real-world deployment would require clinical validation, appropriate oversight, privacy safeguards, and careful evaluation.
 
-Human oversight remains essential in healthcare-related decision-making.
+---
+
+*Developed as a collaborative six-member project.*
